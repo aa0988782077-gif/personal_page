@@ -15,7 +15,7 @@
     .page{width:min(1000px,calc(100% - 40px));margin:48px auto;background:var(--white);display:grid;grid-template-columns:34% 66%;min-height:760px;box-shadow:0 24px 70px #18253818}
     aside{background:linear-gradient(155deg,var(--navy),var(--navy2));color:#fff;padding:58px 38px;position:relative;overflow:hidden}
     aside:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #c9aa7244;border-radius:50%;right:-145px;top:110px}
-    .monogram{width:92px;height:92px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:"Noto Serif TC",serif;font-size:30px;letter-spacing:3px;margin-bottom:38px}
+    .profile-photo{display:block;width:148px;height:178px;object-fit:cover;object-position:center;border:3px solid var(--gold);outline:1px solid #e6d2a8;outline-offset:4px;border-radius:12px;margin:0 0 38px;box-shadow:0 10px 28px #0005}
     .eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin:0 0 10px}
     h1{font-family:"Noto Serif TC",serif;font-weight:500;font-size:36px;letter-spacing:5px;line-height:1.4;margin:0 0 12px}
     .role{font-size:12px;letter-spacing:2px;color:#d5dbe2;font-weight:300}
@@ -40,14 +40,14 @@
     .interest-mark{color:var(--gold);font-family:Georgia,serif;font-size:18px}
     .interest p{margin:0;font-size:13px;color:#526071}
     footer{border-top:1px solid #eeeae4;padding-top:18px;color:#9aa3ad;font-size:10px;letter-spacing:1.5px}
-    @media(max-width:720px){.page{grid-template-columns:1fr;margin:16px auto;width:calc(100% - 24px)}aside{padding:38px 30px}.monogram{margin-bottom:22px}main{padding:38px 30px}.traits{grid-template-columns:1fr}h1{font-size:32px}}
+    @media(max-width:720px){.page{grid-template-columns:1fr;margin:16px auto;width:calc(100% - 24px)}aside{padding:38px 30px}.profile-photo{width:132px;height:158px;margin-bottom:26px}main{padding:38px 30px}.traits{grid-template-columns:1fr}h1{font-size:32px}}
     @media print{body{background:#fff}.page{width:100%;margin:0;box-shadow:none;min-height:100vh;break-inside:avoid}aside{print-color-adjust:exact;-webkit-print-color-adjust:exact}.trait{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
   </style>
 </head>
 <body>
   <div class="page">
     <aside>
-      <div class="monogram" aria-label="紫瑜">紫瑜</div>
+      <img class="profile-photo" src="profile-photo.webp" alt="吳紫瑜個人照片">
       <p class="eyebrow">Personal Profile</p>
       <h1>吳紫瑜</h1>
       <div class="role">PERSONAL RESUME · 個人履歷</div>
