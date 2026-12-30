@@ -39,6 +39,11 @@
     .interest{display:flex;gap:14px;align-items:flex-start;padding:8px 0}
     .interest-mark{color:var(--gold);font-family:Georgia,serif;font-size:18px}
     .interest p{margin:0;font-size:13px;color:#526071}
+
+    .motto{margin:10px 0 42px;padding:22px 24px;border-left:3px solid var(--gold);background:#faf9f6;color:var(--navy);font-family:"Noto Serif TC",serif;font-size:16px;line-height:2;letter-spacing:.5px;animation:shadow-drop-br .4s cubic-bezier(.25,.46,.45,.94) both}
+    .motto-label{display:block;margin-bottom:7px;color:var(--gold);font-family:"Noto Sans TC",sans-serif;font-size:10px;letter-spacing:2.5px}
+    @keyframes shadow-drop-br{0%{box-shadow:0 0 0 0 transparent}100%{box-shadow:8px 8px 16px -8px rgba(0,0,0,.35)}}
+    @media(prefers-reduced-motion:reduce){.motto{animation:none;box-shadow:8px 8px 16px -8px rgba(0,0,0,.2)}}
     footer{border-top:1px solid #eeeae4;padding-top:18px;color:#9aa3ad;font-size:10px;letter-spacing:1.5px}
     @media(max-width:720px){.page{grid-template-columns:1fr;margin:16px auto;width:calc(100% - 24px)}aside{padding:38px 30px}.profile-photo{width:132px;height:158px;margin-bottom:26px}main{padding:38px 30px}.traits{grid-template-columns:1fr}h1{font-size:32px}}
     @media print{body{background:#fff}.page{width:100%;margin:0;box-shadow:none;min-height:100vh;break-inside:avoid}aside{print-color-adjust:exact;-webkit-print-color-adjust:exact}.trait{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
